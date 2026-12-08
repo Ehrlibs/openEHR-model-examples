@@ -1,6 +1,6 @@
 {
   "templateId" : "simple-diagnose-and-vitals",
-  "semVer" : "0.1.0",
+  "semVer" : "0.4.0",
   "version" : "2.3",
   "defaultLanguage" : "en",
   "languages" : [ "sv", "de", "en" ],
@@ -64,7 +64,7 @@
       "rmType" : "EVALUATION",
       "nodeId" : "openEHR-EHR-EVALUATION.problem_diagnosis.v1",
       "min" : 0,
-      "max" : 1,
+      "max" : -1,
       "localizedNames" : {
         "sv" : "Problem/Diagnos",
         "de" : "Problem/Diagnose",
@@ -98,9 +98,63 @@
           "en" : "Identification of the problem or diagnosis, by name."
         },
         "annotations" : {
-          "comment" : "Coding of the name of the problem or diagnosis with a terminology is preferred, where possible."
+          "comment" : "Coding of the name of the problem or diagnosis with a terminology is preferred, where possible.",
+          "ui.detail_priority" : "0"
         },
         "aqlPath" : "/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0002]/value",
+        "inputs" : [ {
+          "type" : "TEXT"
+        } ]
+      }, {
+        "id" : "clinical_description",
+        "name" : "Clinical description",
+        "localizedName" : "Clinical description",
+        "rmType" : "DV_TEXT",
+        "nodeId" : "at0009",
+        "min" : 0,
+        "max" : 1,
+        "localizedNames" : {
+          "sv" : "Klinisk beskrivning",
+          "de" : "Klinische Beschreibung",
+          "en" : "Clinical description"
+        },
+        "localizedDescriptions" : {
+          "sv" : "En beskrivning av problemet eller diagnosen.",
+          "de" : "Beschreibung des Problems oder der Diagnose.",
+          "en" : "Narrative description about the problem or diagnosis."
+        },
+        "annotations" : {
+          "comment" : "Use to provide background and context, including evolution, episodes or exacerbations, progress and any other relevant details, about the problem or diagnosis.",
+          "ui.detail_priority" : "1",
+          "ui.disclosure" : "more"
+        },
+        "aqlPath" : "/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0009]/value",
+        "inputs" : [ {
+          "type" : "TEXT"
+        } ]
+      }, {
+        "id" : "comment",
+        "name" : "Comment",
+        "localizedName" : "Comment",
+        "rmType" : "DV_TEXT",
+        "nodeId" : "at0069",
+        "min" : 0,
+        "max" : 1,
+        "localizedNames" : {
+          "sv" : "Kommentar",
+          "de" : "Kommentar",
+          "en" : "Comment"
+        },
+        "localizedDescriptions" : {
+          "sv" : "En extra beskrivning av problemet eller diagnosen som inte tagits upp i andra fält.",
+          "de" : "Ergänzende Beschreibung des Problems oder der Diagnose, die nicht anderweitig erfasst wurde.",
+          "en" : "Additional narrative about the problem or diagnosis not captured in other fields."
+        },
+        "annotations" : {
+          "ui.detail_priority" : "1",
+          "ui.disclosure" : "more"
+        },
+        "aqlPath" : "/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0069]/value",
         "inputs" : [ {
           "type" : "TEXT"
         } ]
@@ -149,7 +203,7 @@
       "rmType" : "SECTION",
       "nodeId" : "openEHR-EHR-SECTION.adhoc.v1",
       "min" : 0,
-      "max" : 1,
+      "max" : -1,
       "localizedNames" : {
         "sv" : "Vitalparametrar",
         "de" : "Ad hoc Überschrift",
@@ -159,6 +213,9 @@
         "sv" : "En allmän avsnittsrubrik som döps om i en openEHR-mall för att passa in i en specifik klinisk kontext.",
         "de" : "Eine generische Abschnittsüberschrift eines Templates, welche entsprechend dem spezifischen klinischen Kontext umbenannt werden sollte.",
         "en" : "A generic section header which should be renamed in a template to suit a specific clinical context."
+      },
+      "annotations" : {
+        "ui.organiser" : "yes"
       },
       "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']",
       "children" : [ {
@@ -198,6 +255,9 @@
             "de" : "Standardmäßiger, nicht näher beschriebener Zeitpunkt oder Intervall Ereignis welches in einem Template oder bei der Anwendung genauer definiert werden kann.",
             "en" : "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time."
           },
+          "annotations" : {
+            "ui.hide_structural" : "yes"
+          },
           "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.respiration.v2]/data[at0001]/events[at0002]",
           "children" : [ {
             "id" : "rate",
@@ -216,6 +276,9 @@
               "sv" : "Spontanandningens frekvens.",
               "de" : "Die Frequenz der Spontanatmung.",
               "en" : "The frequency of spontaneous breathing."
+            },
+            "annotations" : {
+              "ui.detail_priority" : "0"
             },
             "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.respiration.v2]/data[at0001]/events[at0002]/data[at0003]/items[at0004]/value",
             "inputs" : [ {
@@ -344,6 +407,9 @@
             "de" : "Ein Standardwert, ein spezifizierter Zeitpunkt oder ein Intervallereignis, welches explizit in einem Template oder während der Laufzeit definiert werden kann.",
             "en" : "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time."
           },
+          "annotations" : {
+            "ui.hide_structural" : "yes"
+          },
           "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.pulse.v2]/data[at0002]/events[at0003]",
           "children" : [ {
             "id" : "rate",
@@ -362,6 +428,9 @@
               "sv" : "Puls eller hjärtfrekvens, mätt i slag per minut.",
               "de" : "Die Frequenz, gemessen in Schlägen pro Minute.",
               "en" : "The rate of the pulse or heart beat, measured in beats per minute."
+            },
+            "annotations" : {
+              "ui.detail_priority" : "0"
             },
             "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.pulse.v2]/data[at0002]/events[at0003]/data[at0001]/items[at0004]/value",
             "inputs" : [ {
@@ -493,6 +562,9 @@
             "de" : "Standardmäßiger, nicht näher beschriebener Zeitpunkt oder Intervall Ereignis welches in einem Template oder bei der Anwendung genauer definiert werden kann.",
             "en" : "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time."
           },
+          "annotations" : {
+            "ui.hide_structural" : "yes"
+          },
           "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.blood_pressure.v2]/data[at0001]/events[at0006]",
           "children" : [ {
             "id" : "systolic",
@@ -511,6 +583,10 @@
               "sv" : "Det högsta systemiskt arteriella blodtrycket uppmätt systoliskt eller under sammandragningsfasen av hjärtcykeln.",
               "de" : "Der höchste arterielle Blutdruck eines Zyklus - gemessen in der systolischen oder Kontraktionsphase des Herzens.",
               "en" : "Peak systemic arterial blood pressure  - measured in systolic or contraction phase of the heart cycle."
+            },
+            "annotations" : {
+              "ui.detail_priority" : "0",
+              "ui.inline_with_parent" : "simple"
             },
             "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.blood_pressure.v2]/data[at0001]/events[at0006]/data[at0003]/items[at0004]/value",
             "inputs" : [ {
@@ -581,6 +657,10 @@
               "de" : "Der minimale systemische arterielle Blutdruck eines Zyklus - gemessen in der diastolischen oder Entspannungsphase des Herzens.",
               "en" : "Minimum systemic arterial blood pressure - measured in the diastolic or relaxation phase of the heart cycle."
             },
+            "annotations" : {
+              "ui.detail_priority" : "0",
+              "ui.inline_with_parent" : "simple"
+            },
             "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.blood_pressure.v2]/data[at0001]/events[at0006]/data[at0003]/items[at0005]/value",
             "inputs" : [ {
               "suffix" : "magnitude",
@@ -650,6 +730,10 @@
               "sv" : "Individens kroppsställning under mätningen.",
               "de" : "Die Position der untersuchten Person während der Messung.",
               "en" : "The position of the individual at the time of measurement."
+            },
+            "annotations" : {
+              "ui.detail_priority" : "1",
+              "ui.disclosure" : "more"
             },
             "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.blood_pressure.v2]/data[at0001]/events[at0006]/state[at0007]/items[at0008]/value",
             "inputs" : [ {
@@ -815,6 +899,9 @@
             "de" : "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
             "en" : "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time."
           },
+          "annotations" : {
+            "ui.hide_structural" : "yes"
+          },
           "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.body_temperature.v2]/data[at0002]/events[at0003]",
           "children" : [ {
             "id" : "temperature",
@@ -833,6 +920,9 @@
               "sv" : "Den uppmätta temperaturen.",
               "de" : "Die gemessene Körpertemperatur.",
               "en" : "The measured temperature."
+            },
+            "annotations" : {
+              "ui.detail_priority" : "0"
             },
             "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.body_temperature.v2]/data[at0002]/events[at0003]/data[at0001]/items[at0004]/value",
             "inputs" : [ {
@@ -897,6 +987,32 @@
                 "terminologyId" : "SNOMED-CT"
               }
             }
+          }, {
+            "id" : "comment",
+            "name" : "Comment",
+            "localizedName" : "Comment",
+            "rmType" : "DV_TEXT",
+            "nodeId" : "at0063",
+            "min" : 0,
+            "max" : 1,
+            "localizedNames" : {
+              "sv" : "Kommentar",
+              "de" : "Kommentar",
+              "en" : "Comment"
+            },
+            "localizedDescriptions" : {
+              "sv" : "Kommentarer avseende mätningen av kroppstemperaturen som inte beskrivs i övriga datafält.",
+              "de" : "Zusätzliche Informationen über die Körpertemperatur, die nicht in anderen Bereichen dargestellt wurden.",
+              "en" : "Additional comment about the body temperature measurement not captured in other fields."
+            },
+            "annotations" : {
+              "ui.detail_priority" : "1",
+              "ui.disclosure" : "more"
+            },
+            "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.body_temperature.v2]/data[at0002]/events[at0003]/data[at0001]/items[at0063]/value",
+            "inputs" : [ {
+              "type" : "TEXT"
+            } ]
           }, {
             "id" : "time",
             "name" : "Time",
@@ -984,6 +1100,9 @@
             "de" : "Standardwert, ein undefinierter/s Zeitpunkt oder Intervallereignis, das explizit im Template oder zur Laufzeit der Anwendung definiert werden kann.",
             "en" : "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time."
           },
+          "annotations" : {
+            "ui.hide_structural" : "yes"
+          },
           "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]",
           "children" : [ {
             "id" : "spo",
@@ -1004,7 +1123,8 @@
               "en" : "The saturation of oxygen in the peripheral blood, measured via pulse oximetry."
             },
             "annotations" : {
-              "comment" : "SpO₂ is defined as the percentage of oxyhaemoglobin (HbO₂) to the total concentration of haemoglobin (HbO₂ + deoxyhaemoglobin) in peripheral blood."
+              "comment" : "SpO₂ is defined as the percentage of oxyhaemoglobin (HbO₂) to the total concentration of haemoglobin (HbO₂ + deoxyhaemoglobin) in peripheral blood.",
+              "ui.detail_priority" : "0"
             },
             "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]/data[at0003]/items[at0006]/value",
             "proportionTypes" : [ "percent" ],
@@ -1060,6 +1180,10 @@
               "de" : "Die Sauerstoffmenge, die dem Patienten als Fraktion, als Prozentsatz oder indirekt als Flussrate verabreicht wird oder verabreicht werden soll.\n\n",
               "en" : "The amount of oxygen being delivered, or to be delivered, to the patient given as a fraction, percentage or indirectly as a flow rate."
             },
+            "annotations" : {
+              "ui.detail_priority" : "1",
+              "ui.disclosure" : "more"
+            },
             "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]/state[at0014]/items[openEHR-EHR-CLUSTER.inspired_oxygen.v1]",
             "children" : [ {
               "id" : "flow_rate",
@@ -1080,7 +1204,9 @@
                 "en" : "Oxygen flow rate given to an individual."
               },
               "annotations" : {
-                "comment" : "For example '5 l/min'."
+                "comment" : "For example '5 l/min'.",
+                "ui.detail_priority" : "1",
+                "ui.disclosure" : "more"
               },
               "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]/state[at0014]/items[openEHR-EHR-CLUSTER.inspired_oxygen.v1]/items[at0051]/value",
               "inputs" : [ {
@@ -1144,7 +1270,9 @@
                 "en" : "The patient is receiving air, equivalent to 21% O₂ or 0.21 FiO₂ and an oxygen flow rate of 0 litres per minute."
               },
               "annotations" : {
-                "comment" : "Where 'On air' is set to true, Flow rate, FiO₂ and Percent O₂ should not be recorded. Conversely 'On air' should be omitted if Flow rate, FiO₂ or Percent O₂ are recorded."
+                "comment" : "Where 'On air' is set to true, Flow rate, FiO₂ and Percent O₂ should not be recorded. Conversely 'On air' should be omitted if Flow rate, FiO₂ or Percent O₂ are recorded.",
+                "ui.detail_priority" : "1",
+                "ui.disclosure" : "more"
               },
               "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]/state[at0014]/items[openEHR-EHR-CLUSTER.inspired_oxygen.v1]/items[at0057]/value",
               "inputs" : [ {

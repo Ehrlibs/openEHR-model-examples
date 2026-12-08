@@ -17,7 +17,7 @@
         <other_details id="original_namespace"></other_details>
         <other_details id="original_publisher"></other_details>
         <other_details id="custodian_namespace"></other_details>
-        <other_details id="sem_ver">0.1.0</other_details>
+        <other_details id="sem_ver">0.4.0</other_details>
         <other_details id="build_uid"></other_details>
         <details>
             <language>
@@ -234,11 +234,10 @@
                 <rm_type_name>EVALUATION</rm_type_name>
                 <occurrences>
                     <lower_included>true</lower_included>
-                    <upper_included>true</upper_included>
+                    <upper_included>false</upper_included>
                     <lower_unbounded>false</lower_unbounded>
-                    <upper_unbounded>false</upper_unbounded>
+                    <upper_unbounded>true</upper_unbounded>
                     <lower>0</lower>
-                    <upper>1</upper>
                 </occurrences>
                 <node_id>at0000</node_id>
                 <attributes xsi:type="C_SINGLE_ATTRIBUTE">
@@ -285,6 +284,42 @@
                                     <upper>1</upper>
                                 </occurrences>
                                 <node_id>at0002</node_id>
+                                <attributes xsi:type="C_SINGLE_ATTRIBUTE">
+                                    <rm_attribute_name>value</rm_attribute_name>
+                                    <existence>
+                                        <lower_included>true</lower_included>
+                                        <upper_included>true</upper_included>
+                                        <lower_unbounded>false</lower_unbounded>
+                                        <upper_unbounded>false</upper_unbounded>
+                                        <lower>0</lower>
+                                        <upper>1</upper>
+                                    </existence>
+                                    <match_negated>false</match_negated>
+                                    <children xsi:type="C_COMPLEX_OBJECT">
+                                        <rm_type_name>DV_TEXT</rm_type_name>
+                                        <occurrences>
+                                            <lower_included>true</lower_included>
+                                            <upper_included>true</upper_included>
+                                            <lower_unbounded>false</lower_unbounded>
+                                            <upper_unbounded>false</upper_unbounded>
+                                            <lower>1</lower>
+                                            <upper>1</upper>
+                                        </occurrences>
+                                        <node_id></node_id>
+                                    </children>
+                                </attributes>
+                            </children>
+                            <children xsi:type="C_COMPLEX_OBJECT">
+                                <rm_type_name>ELEMENT</rm_type_name>
+                                <occurrences>
+                                    <lower_included>true</lower_included>
+                                    <upper_included>true</upper_included>
+                                    <lower_unbounded>false</lower_unbounded>
+                                    <upper_unbounded>false</upper_unbounded>
+                                    <lower>0</lower>
+                                    <upper>1</upper>
+                                </occurrences>
+                                <node_id>at0009</node_id>
                                 <attributes xsi:type="C_SINGLE_ATTRIBUTE">
                                     <rm_attribute_name>value</rm_attribute_name>
                                     <existence>
@@ -402,6 +437,42 @@
                                         </right_operand>
                                     </expression>
                                 </includes>
+                            </children>
+                            <children xsi:type="C_COMPLEX_OBJECT">
+                                <rm_type_name>ELEMENT</rm_type_name>
+                                <occurrences>
+                                    <lower_included>true</lower_included>
+                                    <upper_included>true</upper_included>
+                                    <lower_unbounded>false</lower_unbounded>
+                                    <upper_unbounded>false</upper_unbounded>
+                                    <lower>0</lower>
+                                    <upper>1</upper>
+                                </occurrences>
+                                <node_id>at0069</node_id>
+                                <attributes xsi:type="C_SINGLE_ATTRIBUTE">
+                                    <rm_attribute_name>value</rm_attribute_name>
+                                    <existence>
+                                        <lower_included>true</lower_included>
+                                        <upper_included>true</upper_included>
+                                        <lower_unbounded>false</lower_unbounded>
+                                        <upper_unbounded>false</upper_unbounded>
+                                        <lower>0</lower>
+                                        <upper>1</upper>
+                                    </existence>
+                                    <match_negated>false</match_negated>
+                                    <children xsi:type="C_COMPLEX_OBJECT">
+                                        <rm_type_name>DV_TEXT</rm_type_name>
+                                        <occurrences>
+                                            <lower_included>true</lower_included>
+                                            <upper_included>true</upper_included>
+                                            <lower_unbounded>false</lower_unbounded>
+                                            <upper_unbounded>false</upper_unbounded>
+                                            <lower>1</lower>
+                                            <upper>1</upper>
+                                        </occurrences>
+                                        <node_id></node_id>
+                                    </children>
+                                </attributes>
                             </children>
                             <cardinality>
                                 <is_ordered>false</is_ordered>
@@ -619,11 +690,10 @@ If the anatomical location is included in the Problem/diagnosis name via precoor
                 <rm_type_name>SECTION</rm_type_name>
                 <occurrences>
                     <lower_included>true</lower_included>
-                    <upper_included>true</upper_included>
+                    <upper_included>false</upper_included>
                     <lower_unbounded>false</lower_unbounded>
-                    <upper_unbounded>false</upper_unbounded>
+                    <upper_unbounded>true</upper_unbounded>
                     <lower>0</lower>
-                    <upper>1</upper>
                 </occurrences>
                 <node_id>at0000</node_id>
                 <attributes xsi:type="C_MULTIPLE_ATTRIBUTE">
@@ -2704,6 +2774,42 @@ Conducting a full respiratory examination, then some of these findings might be 
                                                                     </precision>
                                                                     <units>[degF]</units>
                                                                 </list>
+                                                            </children>
+                                                        </attributes>
+                                                    </children>
+                                                    <children xsi:type="C_COMPLEX_OBJECT">
+                                                        <rm_type_name>ELEMENT</rm_type_name>
+                                                        <occurrences>
+                                                            <lower_included>true</lower_included>
+                                                            <upper_included>true</upper_included>
+                                                            <lower_unbounded>false</lower_unbounded>
+                                                            <upper_unbounded>false</upper_unbounded>
+                                                            <lower>0</lower>
+                                                            <upper>1</upper>
+                                                        </occurrences>
+                                                        <node_id>at0063</node_id>
+                                                        <attributes xsi:type="C_SINGLE_ATTRIBUTE">
+                                                            <rm_attribute_name>value</rm_attribute_name>
+                                                            <existence>
+                                                                <lower_included>true</lower_included>
+                                                                <upper_included>true</upper_included>
+                                                                <lower_unbounded>false</lower_unbounded>
+                                                                <upper_unbounded>false</upper_unbounded>
+                                                                <lower>0</lower>
+                                                                <upper>1</upper>
+                                                            </existence>
+                                                            <match_negated>false</match_negated>
+                                                            <children xsi:type="C_COMPLEX_OBJECT">
+                                                                <rm_type_name>DV_TEXT</rm_type_name>
+                                                                <occurrences>
+                                                                    <lower_included>true</lower_included>
+                                                                    <upper_included>true</upper_included>
+                                                                    <lower_unbounded>false</lower_unbounded>
+                                                                    <upper_unbounded>false</upper_unbounded>
+                                                                    <lower>1</lower>
+                                                                    <upper>1</upper>
+                                                                </occurrences>
+                                                                <node_id></node_id>
                                                             </children>
                                                         </attributes>
                                                     </children>
@@ -6176,4 +6282,73 @@ barn, för att avgöra om blodtillförseln till kroppsdelen sensorn sitter på �
             </items>
         </term_definitions>
     </component_ontologies>
+    <annotations path="/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0002]">
+        <items id="ui.detail_priority">0</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0009]">
+        <items id="ui.detail_priority">1</items>
+        <items id="ui.disclosure">more</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0069]">
+        <items id="ui.detail_priority">1</items>
+        <items id="ui.disclosure">more</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']">
+        <items id="ui.organiser">yes</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.respiration.v2]/data[at0001]/events[at0002]">
+        <items id="ui.hide_structural">yes</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.respiration.v2]/data[at0001]/events[at0002]/data[at0003]/items[at0004]">
+        <items id="ui.detail_priority">0</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.pulse.v2]/data[at0002]/events[at0003]">
+        <items id="ui.hide_structural">yes</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.pulse.v2]/data[at0002]/events[at0003]/data[at0001]/items[at0004]">
+        <items id="ui.detail_priority">0</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.blood_pressure.v2]/data[at0001]/events[at0006]">
+        <items id="ui.hide_structural">yes</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.blood_pressure.v2]/data[at0001]/events[at0006]/data[at0003]/items[at0004]">
+        <items id="ui.detail_priority">0</items>
+        <items id="ui.inline_with_parent">simple</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.blood_pressure.v2]/data[at0001]/events[at0006]/data[at0003]/items[at0005]">
+        <items id="ui.detail_priority">0</items>
+        <items id="ui.inline_with_parent">simple</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.blood_pressure.v2]/data[at0001]/events[at0006]/state[at0007]/items[at0008]">
+        <items id="ui.detail_priority">1</items>
+        <items id="ui.disclosure">more</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.body_temperature.v2]/data[at0002]/events[at0003]">
+        <items id="ui.hide_structural">yes</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.body_temperature.v2]/data[at0002]/events[at0003]/data[at0001]/items[at0004]">
+        <items id="ui.detail_priority">0</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.body_temperature.v2]/data[at0002]/events[at0003]/data[at0001]/items[at0063]">
+        <items id="ui.detail_priority">1</items>
+        <items id="ui.disclosure">more</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]">
+        <items id="ui.hide_structural">yes</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]/data[at0003]/items[at0006]">
+        <items id="ui.detail_priority">0</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]/state[at0014]/items[openEHR-EHR-CLUSTER.inspired_oxygen.v1]">
+        <items id="ui.detail_priority">1</items>
+        <items id="ui.disclosure">more</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]/state[at0014]/items[openEHR-EHR-CLUSTER.inspired_oxygen.v1]/items[at0051]">
+        <items id="ui.detail_priority">1</items>
+        <items id="ui.disclosure">more</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]/state[at0014]/items[openEHR-EHR-CLUSTER.inspired_oxygen.v1]/items[at0057]">
+        <items id="ui.detail_priority">1</items>
+        <items id="ui.disclosure">more</items>
+    </annotations>
 </template>

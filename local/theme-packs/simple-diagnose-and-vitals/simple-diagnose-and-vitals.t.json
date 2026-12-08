@@ -540,6 +540,24 @@
         }
       }
     },
+    "annotations" : {
+      "@type" : "RESOURCE_ANNOTATIONS",
+      "documentation" : {
+        "en" : {
+          "/data[at0001]/items[at0002.1]" : {
+            "ui.detail_priority" : "0"
+          },
+          "/data[at0001]/items[at0009.1]" : {
+            "ui.detail_priority" : "1",
+            "ui.disclosure" : "more"
+          },
+          "/data[at0001]/items[at0069.1]" : {
+            "ui.detail_priority" : "1",
+            "ui.disclosure" : "more"
+          }
+        }
+      }
+    },
     "parentArchetypeId" : "openEHR-EHR-EVALUATION.problem_diagnosis.v1",
     "differential" : true,
     "archetypeId" : {
@@ -1061,6 +1079,16 @@
         }
       }
     },
+    "annotations" : {
+      "@type" : "RESOURCE_ANNOTATIONS",
+      "documentation" : {
+        "en" : {
+          "" : {
+            "ui.organiser" : "yes"
+          }
+        }
+      }
+    },
     "parentArchetypeId" : "openEHR-EHR-SECTION.adhoc.v1",
     "differential" : true,
     "archetypeId" : {
@@ -1477,6 +1505,19 @@
           "copyright" : "© openEHR Foundation",
           "originalResourceUri" : { },
           "otherDetails" : { }
+        }
+      }
+    },
+    "annotations" : {
+      "@type" : "RESOURCE_ANNOTATIONS",
+      "documentation" : {
+        "en" : {
+          "/data[at0001]/events[at0002.1]" : {
+            "ui.hide_structural" : "yes"
+          },
+          "/data[at0001]/events[at0002.1]/data[at0003]/items[at0004.1]" : {
+            "ui.detail_priority" : "0"
+          }
         }
       }
     },
@@ -2090,6 +2131,19 @@
           "copyright" : "© openEHR Foundation",
           "originalResourceUri" : { },
           "otherDetails" : { }
+        }
+      }
+    },
+    "annotations" : {
+      "@type" : "RESOURCE_ANNOTATIONS",
+      "documentation" : {
+        "en" : {
+          "/data[at0002]/events[at0003.1]" : {
+            "ui.hide_structural" : "yes"
+          },
+          "/data[at0002]/events[at0003.1]/data[at0001.1]/items[at0004.1]" : {
+            "ui.detail_priority" : "0"
+          }
         }
       }
     },
@@ -3212,6 +3266,28 @@
           "misuse" : "No utilitzar per a registrar la mesura de la pressió arterial que NO sigui substituta de la pressió arterial de la circulació sistemàtica. Per exemple, una mesura específica de la pressió de l'artèria pulmonar dreta. Utilitzar OBSERVATION.intravascular_pressure en aquesta situació. \r\n\r\n No utilitzar per registrar mesures de pressió intravenosa. Utilitzar les especialitzacions apropiades de OBSERVATION.intravascular_pressure en aquesta situació.",
           "originalResourceUri" : { },
           "otherDetails" : { }
+        }
+      }
+    },
+    "annotations" : {
+      "@type" : "RESOURCE_ANNOTATIONS",
+      "documentation" : {
+        "en" : {
+          "/data[at0001]/events[at0006.1]" : {
+            "ui.hide_structural" : "yes"
+          },
+          "/data[at0001]/events[at0006.1]/data[at0003.1]/items[at0004.1]" : {
+            "ui.detail_priority" : "0",
+            "ui.inline_with_parent" : "simple"
+          },
+          "/data[at0001]/events[at0006.1]/data[at0003.1]/items[at0005.1]" : {
+            "ui.detail_priority" : "0",
+            "ui.inline_with_parent" : "simple"
+          },
+          "/data[at0001]/events[at0006.1]/state[at0007.1]/items[at0008.1]" : {
+            "ui.detail_priority" : "1",
+            "ui.disclosure" : "more"
+          }
         }
       }
     },
@@ -5017,6 +5093,23 @@
         }
       }
     },
+    "annotations" : {
+      "@type" : "RESOURCE_ANNOTATIONS",
+      "documentation" : {
+        "en" : {
+          "/data[at0002]/events[at0003.1]" : {
+            "ui.hide_structural" : "yes"
+          },
+          "/data[at0002]/events[at0003.1]/data[at0001]/items[at0004]" : {
+            "ui.detail_priority" : "0"
+          },
+          "/data[at0002]/events[at0003.1]/data[at0001]/items[at0063.1]" : {
+            "ui.detail_priority" : "1",
+            "ui.disclosure" : "more"
+          }
+        }
+      }
+    },
     "parentArchetypeId" : "openEHR-EHR-OBSERVATION.body_temperature.v2",
     "differential" : true,
     "archetypeId" : {
@@ -5654,6 +5747,19 @@
         }
       }
     },
+    "annotations" : {
+      "@type" : "RESOURCE_ANNOTATIONS",
+      "documentation" : {
+        "en" : {
+          "/data[at0001]/events[at0002.1]" : {
+            "ui.hide_structural" : "yes"
+          },
+          "/data[at0001]/events[at0002.1]/data[at0003]/items[at0006.1]" : {
+            "ui.detail_priority" : "0"
+          }
+        }
+      }
+    },
     "parentArchetypeId" : "openEHR-EHR-OBSERVATION.pulse_oximetry.v1",
     "differential" : true,
     "archetypeId" : {
@@ -6262,6 +6368,25 @@
           "copyright" : "© openEHR Foundation",
           "originalResourceUri" : { },
           "otherDetails" : { }
+        }
+      }
+    },
+    "annotations" : {
+      "@type" : "RESOURCE_ANNOTATIONS",
+      "documentation" : {
+        "en" : {
+          "" : {
+            "ui.detail_priority" : "1",
+            "ui.disclosure" : "more"
+          },
+          "/items[at0051]" : {
+            "ui.detail_priority" : "1",
+            "ui.disclosure" : "more"
+          },
+          "/items[at0057]" : {
+            "ui.detail_priority" : "1",
+            "ui.disclosure" : "more"
+          }
         }
       }
     },
