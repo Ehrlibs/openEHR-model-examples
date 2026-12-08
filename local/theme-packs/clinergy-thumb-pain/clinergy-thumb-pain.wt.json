@@ -185,11 +185,12 @@
                     ]
                   },
                   {
-                    "id": "symptom_sign",
-                    "name": "Symptom/Sign",
-                    "localizedName": "Symptom/Sign",
+                    "id": "thumb_pain",
+                    "name": "Thumb pain",
+                    "localizedName": "Thumb pain",
                     "localizedNames": {
-                      "en": "Symptom/Sign"
+                      "en": "Thumb pain",
+                      "sv": "Smärta i tummen"
                     },
                     "localizedDescriptions": {
                       "en": "Symptom/Sign"
@@ -198,8 +199,16 @@
                     "nodeId": "openEHR-EHR-CLUSTER.symptom_sign.v2",
                     "min": 0,
                     "max": -1,
-                    "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]",
+                    "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']",
                     "children": [
+                      {
+                        "id": "dv_text",
+                        "name": "dv_text",
+                        "rmType": "DV_TEXT",
+                        "min": 1,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/name"
+                      },
                       {
                         "id": "symptom_sign_name",
                         "name": "Symptom/Sign name",
@@ -214,7 +223,7 @@
                         "nodeId": "at0001",
                         "min": 1,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0001]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0001]",
                         "inputs": [
                           {
                             "type": "TEXT"
@@ -235,7 +244,7 @@
                         "nodeId": "at0151",
                         "min": 0,
                         "max": -1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0151]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0151]",
                         "inputs": [
                           {
                             "type": "TEXT"
@@ -256,7 +265,7 @@
                         "nodeId": "openEHR-EHR-CLUSTER.anatomical_location.v1",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[openEHR-EHR-CLUSTER.anatomical_location.v1]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]",
                         "children": [
                           {
                             "id": "body_site_name",
@@ -272,7 +281,7 @@
                             "nodeId": "at0001",
                             "min": 1,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0001]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0001]",
                             "inputs": [
                               {
                                 "type": "TEXT"
@@ -293,15 +302,12 @@
                             "nodeId": "at0065",
                             "min": 0,
                             "max": -1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0065]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0065]",
                             "inputs": [
                               {
                                 "type": "TEXT"
                               }
-                            ],
-                            "annotations": {
-                              "ui.detail_priority": "0"
-                            }
+                            ]
                           },
                           {
                             "id": "laterality",
@@ -317,7 +323,7 @@
                             "nodeId": "at0002",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0002]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0002]",
                             "inputs": [
                               {
                                 "type": "CODED_TEXT",
@@ -365,7 +371,7 @@
                             "nodeId": "at0064",
                             "min": 0,
                             "max": 2,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0064]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0064]",
                             "inputs": [
                               {
                                 "type": "CODED_TEXT",
@@ -462,7 +468,7 @@
                             "nodeId": "at0055",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0055]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0055]",
                             "inputs": [
                               {
                                 "type": "CODED_TEXT",
@@ -523,7 +529,7 @@
                             "nodeId": "at0023",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0023]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0023]",
                             "inputs": [
                               {
                                 "type": "TEXT"
@@ -544,7 +550,7 @@
                             "nodeId": "at0053",
                             "min": 0,
                             "max": -1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0053]"
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0053]"
                           },
                           {
                             "id": "multimedia_representation",
@@ -560,7 +566,7 @@
                             "nodeId": "at0054",
                             "min": 0,
                             "max": -1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0054]"
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0054]"
                           }
                         ],
                         "annotations": {
@@ -581,7 +587,7 @@
                         "nodeId": "at0002",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0002]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0002]",
                         "inputs": [
                           {
                             "type": "TEXT"
@@ -602,7 +608,7 @@
                         "nodeId": "at0175",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0175]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0175]",
                         "inputs": [
                           {
                             "type": "CODED_TEXT",
@@ -647,7 +653,7 @@
                         "nodeId": "at0186",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0186]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0186]",
                         "inputs": [
                           {
                             "type": "CODED_TEXT",
@@ -688,7 +694,7 @@
                         "nodeId": "at0152",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0152]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0152]",
                         "children": [
                           {
                             "id": "date_time_value",
@@ -703,7 +709,7 @@
                             "rmType": "DV_DATE_TIME",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0152]/value",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0152]/value",
                             "inputs": [
                               {
                                 "type": "DATETIME"
@@ -723,7 +729,7 @@
                             "rmType": "DV_INTERVAL<DV_DATE_TIME>",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0152]/value",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0152]/value",
                             "inputs": [
                               {
                                 "type": "TEXT"
@@ -746,9 +752,10 @@
                         "nodeId": "at0164",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0164]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0164]",
                         "annotations": {
-                          "ui.detail_priority": "0"
+                          "ui.detail_priority": "1",
+                          "ui.disclosure": "more"
                         },
                         "children": [
                           {
@@ -764,7 +771,7 @@
                             "rmType": "DV_TEXT",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0164]/value",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0164]/value",
                             "inputs": [
                               {
                                 "type": "TEXT"
@@ -784,7 +791,7 @@
                             "rmType": "DV_DURATION",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0164]/value",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0164]/value",
                             "inputs": [
                               {
                                 "type": "DURATION"
@@ -804,7 +811,7 @@
                             "rmType": "DV_INTERVAL<DV_DURATION>",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0164]/value",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0164]/value",
                             "inputs": [
                               {
                                 "type": "TEXT"
@@ -827,7 +834,7 @@
                         "nodeId": "at0200",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0200]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0200]",
                         "inputs": [
                           {
                             "type": "DATETIME"
@@ -848,7 +855,7 @@
                         "nodeId": "at0028",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0028]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0028]",
                         "annotations": {
                           "ui.detail_priority": "0"
                         },
@@ -866,7 +873,7 @@
                             "rmType": "DV_DURATION",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0028]/value",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0028]/value",
                             "inputs": [
                               {
                                 "type": "DURATION"
@@ -886,7 +893,7 @@
                             "rmType": "DV_INTERVAL<DV_DURATION>",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0028]/value",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0028]/value",
                             "inputs": [
                               {
                                 "type": "TEXT"
@@ -906,7 +913,7 @@
                             "rmType": "DV_TEXT",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0028]/value",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0028]/value",
                             "inputs": [
                               {
                                 "type": "TEXT"
@@ -929,7 +936,7 @@
                         "nodeId": "at0021",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0021]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0021]",
                         "inputs": [
                           {
                             "type": "CODED_TEXT",
@@ -977,7 +984,7 @@
                         "nodeId": "at0198",
                         "min": 0,
                         "max": -1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0198]"
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0198]"
                       },
                       {
                         "id": "character",
@@ -993,7 +1000,7 @@
                         "nodeId": "at0189",
                         "min": 0,
                         "max": -1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0189]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0189]",
                         "inputs": [
                           {
                             "type": "TEXT"
@@ -1017,7 +1024,7 @@
                         "nodeId": "at0180",
                         "min": 0,
                         "max": -1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0180]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0180]",
                         "inputs": [
                           {
                             "type": "CODED_TEXT",
@@ -1070,7 +1077,7 @@
                         "nodeId": "at0003",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0003]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0003]",
                         "inputs": [
                           {
                             "type": "TEXT"
@@ -1095,7 +1102,7 @@
                         "nodeId": "at0018",
                         "min": 0,
                         "max": -1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0018]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0018]",
                         "children": [
                           {
                             "id": "factor",
@@ -1111,7 +1118,7 @@
                             "nodeId": "at0019",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0018]/items[at0019]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0018]/items[at0019]",
                             "inputs": [
                               {
                                 "type": "TEXT"
@@ -1132,7 +1139,7 @@
                             "nodeId": "at0197",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0018]/items[at0197]"
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0018]/items[at0197]"
                           },
                           {
                             "id": "effect",
@@ -1148,7 +1155,7 @@
                             "nodeId": "at0017",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0018]/items[at0017]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0018]/items[at0017]",
                             "inputs": [
                               {
                                 "type": "CODED_TEXT",
@@ -1193,7 +1200,7 @@
                             "nodeId": "at0056",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0018]/items[at0056]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0018]/items[at0056]",
                             "inputs": [
                               {
                                 "type": "TEXT"
@@ -1216,7 +1223,7 @@
                         "nodeId": "at0165",
                         "min": 0,
                         "max": -1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0165]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0165]",
                         "children": [
                           {
                             "id": "factor",
@@ -1232,7 +1239,7 @@
                             "nodeId": "at0170",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0165]/items[at0170]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0165]/items[at0170]",
                             "inputs": [
                               {
                                 "type": "TEXT"
@@ -1253,7 +1260,7 @@
                             "nodeId": "at0154",
                             "min": 0,
                             "max": -1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0165]/items[at0154]"
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0165]/items[at0154]"
                           },
                           {
                             "id": "time_interval",
@@ -1269,7 +1276,7 @@
                             "nodeId": "at0171",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0165]/items[at0171]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0165]/items[at0171]",
                             "inputs": [
                               {
                                 "type": "DURATION"
@@ -1290,7 +1297,7 @@
                             "nodeId": "at0185",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0165]/items[at0185]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0165]/items[at0185]",
                             "inputs": [
                               {
                                 "type": "TEXT"
@@ -1313,7 +1320,7 @@
                         "nodeId": "at0190",
                         "min": 0,
                         "max": -1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0190]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0190]",
                         "children": [
                           {
                             "id": "factor",
@@ -1329,7 +1336,7 @@
                             "nodeId": "at0193",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0190]/items[at0193]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0190]/items[at0193]",
                             "inputs": [
                               {
                                 "type": "TEXT"
@@ -1350,7 +1357,7 @@
                             "nodeId": "at0194",
                             "min": 0,
                             "max": -1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0190]/items[at0194]"
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0190]/items[at0194]"
                           },
                           {
                             "id": "time_interval",
@@ -1366,7 +1373,7 @@
                             "nodeId": "at0195",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0190]/items[at0195]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0190]/items[at0195]",
                             "inputs": [
                               {
                                 "type": "DURATION"
@@ -1387,7 +1394,7 @@
                             "nodeId": "at0196",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0190]/items[at0196]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0190]/items[at0196]",
                             "inputs": [
                               {
                                 "type": "TEXT"
@@ -1410,7 +1417,7 @@
                         "nodeId": "at0155",
                         "min": 0,
                         "max": -1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0155]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0155]",
                         "inputs": [
                           {
                             "type": "TEXT"
@@ -1431,7 +1438,7 @@
                         "nodeId": "at0037",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0037]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0037]",
                         "inputs": [
                           {
                             "type": "TEXT"
@@ -1452,7 +1459,7 @@
                         "nodeId": "openEHR-EHR-CLUSTER.symptom_sign_frequency.v0",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[openEHR-EHR-CLUSTER.symptom_sign_frequency.v0]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[openEHR-EHR-CLUSTER.symptom_sign_frequency.v0]",
                         "children": [
                           {
                             "id": "frequency_category",
@@ -1468,7 +1475,7 @@
                             "nodeId": "at0001",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[openEHR-EHR-CLUSTER.symptom_sign_frequency.v0]/items[at0001]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[openEHR-EHR-CLUSTER.symptom_sign_frequency.v0]/items[at0001]",
                             "inputs": [
                               {
                                 "type": "CODED_TEXT",
@@ -1506,7 +1513,7 @@
                         "nodeId": "openEHR-EHR-CLUSTER.palpation_characteristics.v0",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[openEHR-EHR-CLUSTER.palpation_characteristics.v0]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[openEHR-EHR-CLUSTER.palpation_characteristics.v0]",
                         "children": [
                           {
                             "id": "consistency",
@@ -1522,7 +1529,1512 @@
                             "nodeId": "at0001",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[openEHR-EHR-CLUSTER.palpation_characteristics.v0]/items[at0001]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[openEHR-EHR-CLUSTER.palpation_characteristics.v0]/items[at0001]",
+                            "inputs": [
+                              {
+                                "type": "CODED_TEXT",
+                                "suffix": "code"
+                              },
+                              {
+                                "type": "TEXT",
+                                "suffix": "value"
+                              },
+                              {
+                                "type": "TEXT",
+                                "suffix": "terminology"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "surface_texture",
+                            "name": "Surface texture",
+                            "localizedName": "Surface texture",
+                            "localizedNames": {
+                              "en": "Surface texture"
+                            },
+                            "localizedDescriptions": {
+                              "en": "The texture of the surface on palpation."
+                            },
+                            "rmType": "DV_CODED_TEXT",
+                            "nodeId": "at0006",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[openEHR-EHR-CLUSTER.palpation_characteristics.v0]/items[at0006]",
+                            "inputs": [
+                              {
+                                "type": "CODED_TEXT",
+                                "suffix": "code"
+                              },
+                              {
+                                "type": "TEXT",
+                                "suffix": "value"
+                              },
+                              {
+                                "type": "TEXT",
+                                "suffix": "terminology"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "resolution_date_time",
+                        "name": "Resolution date/time",
+                        "localizedName": "Resolution date/time",
+                        "localizedNames": {
+                          "en": "Resolution date/time"
+                        },
+                        "localizedDescriptions": {
+                          "en": "The timing of the cessation of this episode of the symptom or sign."
+                        },
+                        "rmType": "DV_DATE_TIME",
+                        "nodeId": "at0161",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0161]",
+                        "inputs": [
+                          {
+                            "type": "DATETIME"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "description_of_previous_episodes",
+                        "name": "Description of previous episodes",
+                        "localizedName": "Description of previous episodes",
+                        "localizedNames": {
+                          "en": "Description of previous episodes"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Narrative description of any or all previous episodes."
+                        },
+                        "rmType": "DV_TEXT",
+                        "nodeId": "at0057",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0057]",
+                        "inputs": [
+                          {
+                            "type": "TEXT"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "number_of_previous_episodes",
+                        "name": "Number of previous episodes",
+                        "localizedName": "Number of previous episodes",
+                        "localizedNames": {
+                          "en": "Number of previous episodes"
+                        },
+                        "localizedDescriptions": {
+                          "en": "The number of times this symptom or sign has previously occurred."
+                        },
+                        "rmType": "DV_COUNT",
+                        "nodeId": "at0031",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0031]",
+                        "inputs": [
+                          {
+                            "type": "INTEGER"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "previous_episodes",
+                        "name": "Previous episodes",
+                        "localizedName": "Previous episodes",
+                        "localizedNames": {
+                          "en": "Previous episodes"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Structured details of the symptom or sign during a previous episode."
+                        },
+                        "rmType": "CLUSTER",
+                        "nodeId": "at0146",
+                        "min": 0,
+                        "max": -1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0146]"
+                      },
+                      {
+                        "id": "associated_symptom_sign",
+                        "name": "Associated symptom/sign",
+                        "localizedName": "Associated symptom/sign",
+                        "localizedNames": {
+                          "en": "Associated symptom/sign"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Structured details about any associated symptoms or signs that are concurrent."
+                        },
+                        "rmType": "CLUSTER",
+                        "nodeId": "at0063",
+                        "min": 0,
+                        "max": -1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0063]"
+                      },
+                      {
+                        "id": "comment",
+                        "name": "Comment",
+                        "localizedName": "Comment",
+                        "localizedNames": {
+                          "en": "Comment"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Additional narrative about the symptom or sign not captured in other fields."
+                        },
+                        "rmType": "DV_TEXT",
+                        "nodeId": "at0163",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0163]",
+                        "inputs": [
+                          {
+                            "type": "TEXT"
+                          }
+                        ]
+                      }
+                    ],
+                    "annotations": {
+                      "L10n.en": "Thumb pain",
+                      "L10n.sv": "Smärta i tummen",
+                      "ui.core_concept": "yes"
+                    }
+                  },
+                  {
+                    "id": "thumb_swelling",
+                    "name": "Thumb swelling",
+                    "localizedName": "Thumb swelling",
+                    "localizedNames": {
+                      "en": "Thumb swelling",
+                      "sv": "Svullnad i tummen"
+                    },
+                    "localizedDescriptions": {
+                      "en": "Symptom/Sign"
+                    },
+                    "rmType": "CLUSTER",
+                    "nodeId": "openEHR-EHR-CLUSTER.symptom_sign.v2",
+                    "min": 0,
+                    "max": -1,
+                    "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']",
+                    "children": [
+                      {
+                        "id": "dv_text",
+                        "name": "dv_text",
+                        "rmType": "DV_TEXT",
+                        "min": 1,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/name"
+                      },
+                      {
+                        "id": "symptom_sign_name",
+                        "name": "Symptom/Sign name",
+                        "localizedName": "Symptom/Sign name",
+                        "localizedNames": {
+                          "en": "Symptom/Sign name"
+                        },
+                        "localizedDescriptions": {
+                          "en": "The name of the reported symptom or sign."
+                        },
+                        "rmType": "DV_TEXT",
+                        "nodeId": "at0001",
+                        "min": 1,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0001]",
+                        "inputs": [
+                          {
+                            "type": "TEXT"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "body_site",
+                        "name": "Body site",
+                        "localizedName": "Body site",
+                        "localizedNames": {
+                          "en": "Body site"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Simple body site where the symptom or sign was reported."
+                        },
+                        "rmType": "DV_TEXT",
+                        "nodeId": "at0151",
+                        "min": 0,
+                        "max": -1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0151]",
+                        "inputs": [
+                          {
+                            "type": "TEXT"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "anatomical_location",
+                        "name": "Anatomical location",
+                        "localizedName": "Anatomical location",
+                        "localizedNames": {
+                          "en": "Anatomical location"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Anatomical location"
+                        },
+                        "rmType": "CLUSTER",
+                        "nodeId": "openEHR-EHR-CLUSTER.anatomical_location.v1",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]",
+                        "children": [
+                          {
+                            "id": "body_site_name",
+                            "name": "Body site name",
+                            "localizedName": "Body site name",
+                            "localizedNames": {
+                              "en": "Body site name"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Identification of a single physical site either on, or within, the human body."
+                            },
+                            "rmType": "DV_TEXT",
+                            "nodeId": "at0001",
+                            "min": 1,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0001]",
+                            "inputs": [
+                              {
+                                "type": "TEXT"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "specific_site",
+                            "name": "Specific site",
+                            "localizedName": "Specific site",
+                            "localizedNames": {
+                              "en": "Specific site"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Additional detail using a specific region or a point on, or within, the identified body site."
+                            },
+                            "rmType": "DV_TEXT",
+                            "nodeId": "at0065",
+                            "min": 0,
+                            "max": -1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0065]",
+                            "inputs": [
+                              {
+                                "type": "TEXT"
+                              }
+                            ],
+                            "annotations": {
+                              "ui.detail_priority": "0"
+                            }
+                          },
+                          {
+                            "id": "laterality",
+                            "name": "Laterality",
+                            "localizedName": "Laterality",
+                            "localizedNames": {
+                              "en": "Laterality"
+                            },
+                            "localizedDescriptions": {
+                              "en": "The side of the body on which the identified body site is located."
+                            },
+                            "rmType": "DV_CODED_TEXT",
+                            "nodeId": "at0002",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0002]",
+                            "inputs": [
+                              {
+                                "type": "CODED_TEXT",
+                                "suffix": "code",
+                                "list": [
+                                  {
+                                    "value": "at0004",
+                                    "label": "Right"
+                                  },
+                                  {
+                                    "value": "at0003",
+                                    "label": "Left"
+                                  },
+                                  {
+                                    "value": "at0083",
+                                    "label": "Right and left"
+                                  }
+                                ],
+                                "terminology": "local"
+                              },
+                              {
+                                "type": "TEXT",
+                                "suffix": "value"
+                              },
+                              {
+                                "type": "TEXT",
+                                "suffix": "terminology"
+                              }
+                            ],
+                            "annotations": {
+                              "ui.detail_priority": "0"
+                            }
+                          },
+                          {
+                            "id": "aspect",
+                            "name": "Aspect",
+                            "localizedName": "Aspect",
+                            "localizedNames": {
+                              "en": "Aspect"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Qualifying detail about the specific aspect of the identified body site."
+                            },
+                            "rmType": "DV_CODED_TEXT",
+                            "nodeId": "at0064",
+                            "min": 0,
+                            "max": 2,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0064]",
+                            "inputs": [
+                              {
+                                "type": "CODED_TEXT",
+                                "suffix": "code",
+                                "list": [
+                                  {
+                                    "value": "at0067",
+                                    "label": "Medial"
+                                  },
+                                  {
+                                    "value": "at0068",
+                                    "label": "Lateral"
+                                  },
+                                  {
+                                    "value": "at0069",
+                                    "label": "Superior"
+                                  },
+                                  {
+                                    "value": "at0070",
+                                    "label": "Inferior"
+                                  },
+                                  {
+                                    "value": "at0071",
+                                    "label": "Anterior"
+                                  },
+                                  {
+                                    "value": "at0072",
+                                    "label": "Posterior"
+                                  },
+                                  {
+                                    "value": "at0073",
+                                    "label": "Proximal"
+                                  },
+                                  {
+                                    "value": "at0074",
+                                    "label": "Distal"
+                                  },
+                                  {
+                                    "value": "at0080",
+                                    "label": "Deep"
+                                  },
+                                  {
+                                    "value": "at0081",
+                                    "label": "Superficial"
+                                  },
+                                  {
+                                    "value": "at0075",
+                                    "label": "Palmar"
+                                  },
+                                  {
+                                    "value": "at0076",
+                                    "label": "Plantar"
+                                  },
+                                  {
+                                    "value": "at0082",
+                                    "label": "Dorsal"
+                                  },
+                                  {
+                                    "value": "at0077",
+                                    "label": "Mid"
+                                  },
+                                  {
+                                    "value": "at0078",
+                                    "label": "Oral"
+                                  },
+                                  {
+                                    "value": "at0079",
+                                    "label": "Anal"
+                                  }
+                                ],
+                                "terminology": "local"
+                              },
+                              {
+                                "type": "TEXT",
+                                "suffix": "value"
+                              },
+                              {
+                                "type": "TEXT",
+                                "suffix": "terminology"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "anatomical_line",
+                            "name": "Anatomical Line",
+                            "localizedName": "Anatomical Line",
+                            "localizedNames": {
+                              "en": "Anatomical Line"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Additional detail using theoretical lines drawn through anatomical structures used to provide a consistent reference point on the human body."
+                            },
+                            "rmType": "DV_CODED_TEXT",
+                            "nodeId": "at0055",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0055]",
+                            "inputs": [
+                              {
+                                "type": "CODED_TEXT",
+                                "suffix": "code",
+                                "list": [
+                                  {
+                                    "value": "at0062",
+                                    "label": "Midline"
+                                  },
+                                  {
+                                    "value": "at0056",
+                                    "label": "Midaxillary line"
+                                  },
+                                  {
+                                    "value": "at0057",
+                                    "label": "Anterior axillary line"
+                                  },
+                                  {
+                                    "value": "at0058",
+                                    "label": "Posterior axillary line"
+                                  },
+                                  {
+                                    "value": "at0059",
+                                    "label": "Mid-clavicular line"
+                                  },
+                                  {
+                                    "value": "at0060",
+                                    "label": "Mid-pupillary line"
+                                  },
+                                  {
+                                    "value": "at0063",
+                                    "label": "Mid-scapular line"
+                                  }
+                                ],
+                                "terminology": "local"
+                              },
+                              {
+                                "type": "TEXT",
+                                "suffix": "value"
+                              },
+                              {
+                                "type": "TEXT",
+                                "suffix": "terminology"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "description",
+                            "name": "Description",
+                            "localizedName": "Description",
+                            "localizedNames": {
+                              "en": "Description"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Narrative description that can be used to further refine and support the 'Body site name'."
+                            },
+                            "rmType": "DV_TEXT",
+                            "nodeId": "at0023",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0023]",
+                            "inputs": [
+                              {
+                                "type": "TEXT"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "alternative_structure",
+                            "name": "Alternative structure",
+                            "localizedName": "Alternative structure",
+                            "localizedNames": {
+                              "en": "Alternative structure"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Additional detail about the anatomical site using alternative approaches to describe the same body site."
+                            },
+                            "rmType": "CLUSTER",
+                            "nodeId": "at0053",
+                            "min": 0,
+                            "max": -1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0053]"
+                          },
+                          {
+                            "id": "multimedia_representation",
+                            "name": "Multimedia representation",
+                            "localizedName": "Multimedia representation",
+                            "localizedNames": {
+                              "en": "Multimedia representation"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Image or other media used to support identification of the body site."
+                            },
+                            "rmType": "CLUSTER",
+                            "nodeId": "at0054",
+                            "min": 0,
+                            "max": -1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[openEHR-EHR-CLUSTER.anatomical_location.v1]/items[at0054]"
+                          }
+                        ],
+                        "annotations": {
+                          "ui.hide_structural": "yes"
+                        }
+                      },
+                      {
+                        "id": "description",
+                        "name": "Description",
+                        "localizedName": "Description",
+                        "localizedNames": {
+                          "en": "Description"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Narrative description about the reported symptom or sign."
+                        },
+                        "rmType": "DV_TEXT",
+                        "nodeId": "at0002",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0002]",
+                        "inputs": [
+                          {
+                            "type": "TEXT"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "episodicity",
+                        "name": "Episodicity",
+                        "localizedName": "Episodicity",
+                        "localizedNames": {
+                          "en": "Episodicity"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Category of this episode for the identified symptom or sign."
+                        },
+                        "rmType": "DV_CODED_TEXT",
+                        "nodeId": "at0175",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0175]",
+                        "inputs": [
+                          {
+                            "type": "CODED_TEXT",
+                            "suffix": "code",
+                            "list": [
+                              {
+                                "value": "at0176",
+                                "label": "New"
+                              },
+                              {
+                                "value": "at0178",
+                                "label": "Ongoing"
+                              },
+                              {
+                                "value": "at0177",
+                                "label": "Indeterminate"
+                              }
+                            ],
+                            "terminology": "local"
+                          },
+                          {
+                            "type": "TEXT",
+                            "suffix": "value"
+                          },
+                          {
+                            "type": "TEXT",
+                            "suffix": "terminology"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "occurrence",
+                        "name": "Occurrence",
+                        "localizedName": "Occurrence",
+                        "localizedNames": {
+                          "en": "Occurrence"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Type of occurrence for this symptom or sign?"
+                        },
+                        "rmType": "DV_CODED_TEXT",
+                        "nodeId": "at0186",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0186]",
+                        "inputs": [
+                          {
+                            "type": "CODED_TEXT",
+                            "suffix": "code",
+                            "list": [
+                              {
+                                "value": "at0187",
+                                "label": "First occurrence"
+                              },
+                              {
+                                "value": "at0188",
+                                "label": "Recurrence"
+                              }
+                            ],
+                            "terminology": "local"
+                          },
+                          {
+                            "type": "TEXT",
+                            "suffix": "value"
+                          },
+                          {
+                            "type": "TEXT",
+                            "suffix": "terminology"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "episode_onset",
+                        "name": "Episode onset",
+                        "localizedName": "Episode onset",
+                        "localizedNames": {
+                          "en": "Episode onset"
+                        },
+                        "localizedDescriptions": {
+                          "en": "The onset for this episode of the symptom or sign."
+                        },
+                        "rmType": "ELEMENT",
+                        "nodeId": "at0152",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0152]",
+                        "children": [
+                          {
+                            "id": "date_time_value",
+                            "name": "Episode onset",
+                            "localizedName": "Episode onset",
+                            "localizedNames": {
+                              "en": "Episode onset"
+                            },
+                            "localizedDescriptions": {
+                              "en": "The onset for this episode of the symptom or sign."
+                            },
+                            "rmType": "DV_DATE_TIME",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0152]/value",
+                            "inputs": [
+                              {
+                                "type": "DATETIME"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "interval_of_date_time_value",
+                            "name": "Episode onset",
+                            "localizedName": "Episode onset",
+                            "localizedNames": {
+                              "en": "Episode onset"
+                            },
+                            "localizedDescriptions": {
+                              "en": "The onset for this episode of the symptom or sign."
+                            },
+                            "rmType": "DV_INTERVAL<DV_DATE_TIME>",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0152]/value",
+                            "inputs": [
+                              {
+                                "type": "TEXT"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "onset_timing",
+                        "name": "Onset timing",
+                        "localizedName": "Onset timing",
+                        "localizedNames": {
+                          "en": "Onset timing"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Timing of the onset and development of the symptom or sign."
+                        },
+                        "rmType": "ELEMENT",
+                        "nodeId": "at0164",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0164]",
+                        "annotations": {
+                          "ui.detail_priority": "0"
+                        },
+                        "children": [
+                          {
+                            "id": "text_value",
+                            "name": "Onset timing",
+                            "localizedName": "Onset timing",
+                            "localizedNames": {
+                              "en": "Onset timing"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Timing of the onset and development of the symptom or sign."
+                            },
+                            "rmType": "DV_TEXT",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0164]/value",
+                            "inputs": [
+                              {
+                                "type": "TEXT"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "duration_value",
+                            "name": "Onset timing",
+                            "localizedName": "Onset timing",
+                            "localizedNames": {
+                              "en": "Onset timing"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Timing of the onset and development of the symptom or sign."
+                            },
+                            "rmType": "DV_DURATION",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0164]/value",
+                            "inputs": [
+                              {
+                                "type": "DURATION"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "interval_of_duration_value",
+                            "name": "Onset timing",
+                            "localizedName": "Onset timing",
+                            "localizedNames": {
+                              "en": "Onset timing"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Timing of the onset and development of the symptom or sign."
+                            },
+                            "rmType": "DV_INTERVAL<DV_DURATION>",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0164]/value",
+                            "inputs": [
+                              {
+                                "type": "TEXT"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "nadir",
+                        "name": "Nadir",
+                        "localizedName": "Nadir",
+                        "localizedNames": {
+                          "en": "Nadir"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Date/time when a monophasic, progressive symptom or sign reached its' maximal intensity or functional impact."
+                        },
+                        "rmType": "DV_DATE_TIME",
+                        "nodeId": "at0200",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0200]",
+                        "inputs": [
+                          {
+                            "type": "DATETIME"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "episode_duration",
+                        "name": "Episode duration",
+                        "localizedName": "Episode duration",
+                        "localizedNames": {
+                          "en": "Episode duration"
+                        },
+                        "localizedDescriptions": {
+                          "en": "The duration of this episode of the symptom or sign since initial onset."
+                        },
+                        "rmType": "ELEMENT",
+                        "nodeId": "at0028",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0028]",
+                        "annotations": {
+                          "ui.detail_priority": "0"
+                        },
+                        "children": [
+                          {
+                            "id": "duration_value",
+                            "name": "Episode duration",
+                            "localizedName": "Episode duration",
+                            "localizedNames": {
+                              "en": "Episode duration"
+                            },
+                            "localizedDescriptions": {
+                              "en": "The duration of this episode of the symptom or sign since initial onset."
+                            },
+                            "rmType": "DV_DURATION",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0028]/value",
+                            "inputs": [
+                              {
+                                "type": "DURATION"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "interval_of_duration_value",
+                            "name": "Episode duration",
+                            "localizedName": "Episode duration",
+                            "localizedNames": {
+                              "en": "Episode duration"
+                            },
+                            "localizedDescriptions": {
+                              "en": "The duration of this episode of the symptom or sign since initial onset."
+                            },
+                            "rmType": "DV_INTERVAL<DV_DURATION>",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0028]/value",
+                            "inputs": [
+                              {
+                                "type": "TEXT"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "text_value",
+                            "name": "Episode duration",
+                            "localizedName": "Episode duration",
+                            "localizedNames": {
+                              "en": "Episode duration"
+                            },
+                            "localizedDescriptions": {
+                              "en": "The duration of this episode of the symptom or sign since initial onset."
+                            },
+                            "rmType": "DV_TEXT",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0028]/value",
+                            "inputs": [
+                              {
+                                "type": "TEXT"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "severity_category",
+                        "name": "Severity category",
+                        "localizedName": "Severity category",
+                        "localizedNames": {
+                          "en": "Severity category"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Category representing the overall severity of the symptom or sign."
+                        },
+                        "rmType": "DV_CODED_TEXT",
+                        "nodeId": "at0021",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0021]",
+                        "inputs": [
+                          {
+                            "type": "CODED_TEXT",
+                            "suffix": "code",
+                            "list": [
+                              {
+                                "value": "at0023",
+                                "label": "Mild"
+                              },
+                              {
+                                "value": "at0024",
+                                "label": "Moderate"
+                              },
+                              {
+                                "value": "at0025",
+                                "label": "Severe"
+                              }
+                            ],
+                            "terminology": "local"
+                          },
+                          {
+                            "type": "TEXT",
+                            "suffix": "value"
+                          },
+                          {
+                            "type": "TEXT",
+                            "suffix": "terminology"
+                          }
+                        ],
+                        "annotations": {
+                          "ui.detail_priority": "0"
+                        }
+                      },
+                      {
+                        "id": "severity_rating",
+                        "name": "Severity rating",
+                        "localizedName": "Severity rating",
+                        "localizedNames": {
+                          "en": "Severity rating"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Numerical rating scale representing the overall severity of the symptom or sign."
+                        },
+                        "rmType": "CLUSTER",
+                        "nodeId": "at0198",
+                        "min": 0,
+                        "max": -1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0198]"
+                      },
+                      {
+                        "id": "character",
+                        "name": "Character",
+                        "localizedName": "Character",
+                        "localizedNames": {
+                          "en": "Character"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Word or short phrase describing the nature of the symptom or sign."
+                        },
+                        "rmType": "DV_TEXT",
+                        "nodeId": "at0189",
+                        "min": 0,
+                        "max": -1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0189]",
+                        "inputs": [
+                          {
+                            "type": "TEXT"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "progression",
+                        "name": "Progression",
+                        "localizedName": "Progression",
+                        "localizedNames": {
+                          "en": "Progression"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Description progression of the symptom or sign at the time of reporting."
+                        },
+                        "rmType": "DV_CODED_TEXT",
+                        "nodeId": "at0180",
+                        "min": 0,
+                        "max": -1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0180]",
+                        "inputs": [
+                          {
+                            "type": "CODED_TEXT",
+                            "suffix": "code",
+                            "list": [
+                              {
+                                "value": "at0183",
+                                "label": "Worsening"
+                              },
+                              {
+                                "value": "at0182",
+                                "label": "Unchanged"
+                              },
+                              {
+                                "value": "at0181",
+                                "label": "Improving"
+                              },
+                              {
+                                "value": "at0184",
+                                "label": "Resolved"
+                              }
+                            ],
+                            "terminology": "local"
+                          },
+                          {
+                            "type": "TEXT",
+                            "suffix": "value"
+                          },
+                          {
+                            "type": "TEXT",
+                            "suffix": "terminology"
+                          }
+                        ],
+                        "annotations": {
+                          "ui.detail_priority": "1",
+                          "ui.disclosure": "more"
+                        }
+                      },
+                      {
+                        "id": "pattern",
+                        "name": "Pattern",
+                        "localizedName": "Pattern",
+                        "localizedNames": {
+                          "en": "Pattern"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Narrative description about the pattern of the symptom or sign during this episode."
+                        },
+                        "rmType": "DV_TEXT",
+                        "nodeId": "at0003",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0003]",
+                        "inputs": [
+                          {
+                            "type": "TEXT"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "modifying_factor",
+                        "name": "Modifying factor",
+                        "localizedName": "Modifying factor",
+                        "localizedNames": {
+                          "en": "Modifying factor"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Detail about how a specific factor effects the identified symptom or sign during this episode."
+                        },
+                        "rmType": "CLUSTER",
+                        "nodeId": "at0018",
+                        "min": 0,
+                        "max": -1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0018]",
+                        "children": [
+                          {
+                            "id": "factor",
+                            "name": "Factor",
+                            "localizedName": "Factor",
+                            "localizedNames": {
+                              "en": "Factor"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Name of the modifying factor."
+                            },
+                            "rmType": "DV_TEXT",
+                            "nodeId": "at0019",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0018]/items[at0019]",
+                            "inputs": [
+                              {
+                                "type": "TEXT"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "factor_detail",
+                            "name": "Factor detail",
+                            "localizedName": "Factor detail",
+                            "localizedNames": {
+                              "en": "Factor detail"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Structured detail about the factor associated with the identified symptom or sign."
+                            },
+                            "rmType": "CLUSTER",
+                            "nodeId": "at0197",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0018]/items[at0197]"
+                          },
+                          {
+                            "id": "effect",
+                            "name": "Effect",
+                            "localizedName": "Effect",
+                            "localizedNames": {
+                              "en": "Effect"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Perceived effect of the modifying factor on the symptom or sign."
+                            },
+                            "rmType": "DV_CODED_TEXT",
+                            "nodeId": "at0017",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0018]/items[at0017]",
+                            "inputs": [
+                              {
+                                "type": "CODED_TEXT",
+                                "suffix": "code",
+                                "list": [
+                                  {
+                                    "value": "at0159",
+                                    "label": "Relieves"
+                                  },
+                                  {
+                                    "value": "at0156",
+                                    "label": "No effect"
+                                  },
+                                  {
+                                    "value": "at0158",
+                                    "label": "Worsens"
+                                  }
+                                ],
+                                "terminology": "local"
+                              },
+                              {
+                                "type": "TEXT",
+                                "suffix": "value"
+                              },
+                              {
+                                "type": "TEXT",
+                                "suffix": "terminology"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "description",
+                            "name": "Description",
+                            "localizedName": "Description",
+                            "localizedNames": {
+                              "en": "Description"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Narrative description of the effect of the modifying factor on the symptom or sign."
+                            },
+                            "rmType": "DV_TEXT",
+                            "nodeId": "at0056",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0018]/items[at0056]",
+                            "inputs": [
+                              {
+                                "type": "TEXT"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "precipitating_factor",
+                        "name": "Precipitating factor",
+                        "localizedName": "Precipitating factor",
+                        "localizedNames": {
+                          "en": "Precipitating factor"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Details about specified factors that are associated with the precipitation of the symptom or sign."
+                        },
+                        "rmType": "CLUSTER",
+                        "nodeId": "at0165",
+                        "min": 0,
+                        "max": -1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0165]",
+                        "children": [
+                          {
+                            "id": "factor",
+                            "name": "Factor",
+                            "localizedName": "Factor",
+                            "localizedNames": {
+                              "en": "Factor"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Name of the health event, symptom, reported sign or other factor."
+                            },
+                            "rmType": "DV_TEXT",
+                            "nodeId": "at0170",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0165]/items[at0170]",
+                            "inputs": [
+                              {
+                                "type": "TEXT"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "factor_detail",
+                            "name": "Factor detail",
+                            "localizedName": "Factor detail",
+                            "localizedNames": {
+                              "en": "Factor detail"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Structured detail about the factor associated with the identified symptom or sign."
+                            },
+                            "rmType": "CLUSTER",
+                            "nodeId": "at0154",
+                            "min": 0,
+                            "max": -1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0165]/items[at0154]"
+                          },
+                          {
+                            "id": "time_interval",
+                            "name": "Time interval",
+                            "localizedName": "Time interval",
+                            "localizedNames": {
+                              "en": "Time interval"
+                            },
+                            "localizedDescriptions": {
+                              "en": "The interval of time between the occurrence or onset of the factor and onset of the symptom or sign."
+                            },
+                            "rmType": "DV_DURATION",
+                            "nodeId": "at0171",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0165]/items[at0171]",
+                            "inputs": [
+                              {
+                                "type": "DURATION"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "description",
+                            "name": "Description",
+                            "localizedName": "Description",
+                            "localizedNames": {
+                              "en": "Description"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Narrative description about the effect of the factor on the identified symptom or sign."
+                            },
+                            "rmType": "DV_TEXT",
+                            "nodeId": "at0185",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0165]/items[at0185]",
+                            "inputs": [
+                              {
+                                "type": "TEXT"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "resolving_factor",
+                        "name": "Resolving factor",
+                        "localizedName": "Resolving factor",
+                        "localizedNames": {
+                          "en": "Resolving factor"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Details about specified factors that are associated with the resolution of the symptom or sign."
+                        },
+                        "rmType": "CLUSTER",
+                        "nodeId": "at0190",
+                        "min": 0,
+                        "max": -1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0190]",
+                        "children": [
+                          {
+                            "id": "factor",
+                            "name": "Factor",
+                            "localizedName": "Factor",
+                            "localizedNames": {
+                              "en": "Factor"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Name of the health event, symptom, reported sign or other factor."
+                            },
+                            "rmType": "DV_TEXT",
+                            "nodeId": "at0193",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0190]/items[at0193]",
+                            "inputs": [
+                              {
+                                "type": "TEXT"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "factor_detail",
+                            "name": "Factor detail",
+                            "localizedName": "Factor detail",
+                            "localizedNames": {
+                              "en": "Factor detail"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Structured detail about the factor associated with the identified symptom or sign."
+                            },
+                            "rmType": "CLUSTER",
+                            "nodeId": "at0194",
+                            "min": 0,
+                            "max": -1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0190]/items[at0194]"
+                          },
+                          {
+                            "id": "time_interval",
+                            "name": "Time interval",
+                            "localizedName": "Time interval",
+                            "localizedNames": {
+                              "en": "Time interval"
+                            },
+                            "localizedDescriptions": {
+                              "en": "The interval of time between the occurrence or onset of the factor and resolution of the symptom or sign."
+                            },
+                            "rmType": "DV_DURATION",
+                            "nodeId": "at0195",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0190]/items[at0195]",
+                            "inputs": [
+                              {
+                                "type": "DURATION"
+                              }
+                            ]
+                          },
+                          {
+                            "id": "description",
+                            "name": "Description",
+                            "localizedName": "Description",
+                            "localizedNames": {
+                              "en": "Description"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Narrative description about the effect of the factor on the identified symptom or sign."
+                            },
+                            "rmType": "DV_TEXT",
+                            "nodeId": "at0196",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0190]/items[at0196]",
+                            "inputs": [
+                              {
+                                "type": "TEXT"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "impact",
+                        "name": "Impact",
+                        "localizedName": "Impact",
+                        "localizedNames": {
+                          "en": "Impact"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Description of the impact of this symptom or sign."
+                        },
+                        "rmType": "DV_TEXT",
+                        "nodeId": "at0155",
+                        "min": 0,
+                        "max": -1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0155]",
+                        "inputs": [
+                          {
+                            "type": "TEXT"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "episode_description",
+                        "name": "Episode description",
+                        "localizedName": "Episode description",
+                        "localizedNames": {
+                          "en": "Episode description"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Narrative description about the course of the symptom or sign during this episode."
+                        },
+                        "rmType": "DV_TEXT",
+                        "nodeId": "at0037",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0037]",
+                        "inputs": [
+                          {
+                            "type": "TEXT"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "symptom_sign_frequency",
+                        "name": "Symptom/sign frequency",
+                        "localizedName": "Symptom/sign frequency",
+                        "localizedNames": {
+                          "en": "Symptom/sign frequency"
+                        },
+                        "localizedDescriptions": {
+                          "en": "How often episodes of an identified symptom or sign occur."
+                        },
+                        "rmType": "CLUSTER",
+                        "nodeId": "openEHR-EHR-CLUSTER.symptom_sign_frequency.v0",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[openEHR-EHR-CLUSTER.symptom_sign_frequency.v0]",
+                        "children": [
+                          {
+                            "id": "frequency_category",
+                            "name": "Frequency category",
+                            "localizedName": "Frequency category",
+                            "localizedNames": {
+                              "en": "Frequency category"
+                            },
+                            "localizedDescriptions": {
+                              "en": "Category describing how often episodes of the symptom or sign occur."
+                            },
+                            "rmType": "DV_CODED_TEXT",
+                            "nodeId": "at0001",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[openEHR-EHR-CLUSTER.symptom_sign_frequency.v0]/items[at0001]",
+                            "inputs": [
+                              {
+                                "type": "CODED_TEXT",
+                                "suffix": "code"
+                              },
+                              {
+                                "type": "TEXT",
+                                "suffix": "value"
+                              },
+                              {
+                                "type": "TEXT",
+                                "suffix": "terminology"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "palpation_characteristics",
+                        "name": "Palpation characteristics",
+                        "localizedName": "Palpation characteristics",
+                        "localizedNames": {
+                          "en": "Palpation characteristics"
+                        },
+                        "localizedDescriptions": {
+                          "en": "Tactile characteristics of a swelling, mass, lesion or organ, as felt on palpation."
+                        },
+                        "rmType": "CLUSTER",
+                        "nodeId": "openEHR-EHR-CLUSTER.palpation_characteristics.v0",
+                        "min": 0,
+                        "max": 1,
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[openEHR-EHR-CLUSTER.palpation_characteristics.v0]",
+                        "children": [
+                          {
+                            "id": "consistency",
+                            "name": "Consistency",
+                            "localizedName": "Consistency",
+                            "localizedNames": {
+                              "en": "Consistency"
+                            },
+                            "localizedDescriptions": {
+                              "en": "How the swelling, mass, lesion or organ feels on palpation."
+                            },
+                            "rmType": "DV_CODED_TEXT",
+                            "nodeId": "at0001",
+                            "min": 0,
+                            "max": 1,
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[openEHR-EHR-CLUSTER.palpation_characteristics.v0]/items[at0001]",
                             "inputs": [
                               {
                                 "type": "CODED_TEXT",
@@ -1556,7 +3068,7 @@
                             "nodeId": "at0006",
                             "min": 0,
                             "max": 1,
-                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[openEHR-EHR-CLUSTER.palpation_characteristics.v0]/items[at0006]",
+                            "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[openEHR-EHR-CLUSTER.palpation_characteristics.v0]/items[at0006]",
                             "inputs": [
                               {
                                 "type": "CODED_TEXT",
@@ -1595,7 +3107,7 @@
                         "nodeId": "at0161",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0161]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0161]",
                         "inputs": [
                           {
                             "type": "DATETIME"
@@ -1616,7 +3128,7 @@
                         "nodeId": "at0057",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0057]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0057]",
                         "inputs": [
                           {
                             "type": "TEXT"
@@ -1637,7 +3149,7 @@
                         "nodeId": "at0031",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0031]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0031]",
                         "inputs": [
                           {
                             "type": "INTEGER"
@@ -1658,7 +3170,7 @@
                         "nodeId": "at0146",
                         "min": 0,
                         "max": -1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0146]"
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0146]"
                       },
                       {
                         "id": "associated_symptom_sign",
@@ -1674,7 +3186,7 @@
                         "nodeId": "at0063",
                         "min": 0,
                         "max": -1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0063]"
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0063]"
                       },
                       {
                         "id": "comment",
@@ -1690,7 +3202,7 @@
                         "nodeId": "at0163",
                         "min": 0,
                         "max": 1,
-                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2]/items[at0163]",
+                        "aqlPath": "/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='History']/items[openEHR-EHR-OBSERVATION.story.v1]/data[at0001]/events[at0002]/data[at0003]/items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0163]",
                         "inputs": [
                           {
                             "type": "TEXT"
@@ -1699,7 +3211,8 @@
                       }
                     ],
                     "annotations": {
-                      "L10n.en": "Symptom/Sign",
+                      "L10n.en": "Thumb swelling",
+                      "L10n.sv": "Svullnad i tummen",
                       "ui.core_concept": "yes"
                     }
                   },

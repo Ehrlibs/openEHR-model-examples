@@ -16,7 +16,11 @@ and it also exercises nesting: symptom form, then linked diagnosis and examinati
 * The template is `templates/thumb-pain-encounter.v2.opt` from the workbench at commit
   [`de32f8b`](https://github.com/erik-sundvalls-bots/penpad-clinergy-workbench/commit/de32f8b7374d9f291538cb1fccc53e31b92f8e66).
   Public walkthrough: <https://pen-pad-revival.github.io/docs/clinergy-thumb-pain-demo/>.
-* The only change to the OPT is the added `<annotations>` items listed below. The web template was regenerated from the
+* Changes to the workbench OPT: the added `<annotations>` items listed below, and one structural change: the single
+  `CLUSTER.symptom_sign.v2` node of the History story is split into two name-constrained sibling instances, `Thumb pain` and
+  `Thumb swelling` (with their `L10n.en`/`L10n.sv` names), so that each Clinergy symptom form gets its own template path
+  (see *Pain and swelling as separate instances*). The workbench composer still writes one unnamed `Symptom/Sign` cluster
+  and would need to name its clusters `Thumb pain` / `Thumb swelling` to match. The web template was regenerated from the
   annotated OPT with ehrtslib 0.20.0 (`buildWebTemplate`, the same generator as the workbench) and differs from an
   un-annotated regeneration only in the `annotations` maps.
 * The archetypes inside the template come from openEHR CKM and keep their own licences and SNOMED CT bindings.
@@ -49,7 +53,7 @@ but leaves value formats to implementation policy, so the values below are **a p
 * `ui.disclosure` is `more` on everything with a level above 0 (PEN&PAD "More").
 * `ui.organiser`, `ui.core_concept`, `ui.hide_structural` are flags with the value `yes`.
 * Every annotated node is explicit; no inheritance from parent nodes is assumed.
-* Nodes without a Clinergy counterpart (for example the CKM archetypes' other elements) are left unannotated.
+* Nodes without a Clinergy counterpart (for example the CKM archetypes' other elements, or swelling-only nodes in the pain instance) are left unannotated.
 
 ### Annotations (path = web template node id path below the root; the OPT path is that node's `aqlPath`)
 
@@ -60,25 +64,34 @@ but leaves value formats to implementation policy, so the values below are **a p
 | `assessment` | `ui.organiser` | `yes` | Section Assessment (diagnosis forms) |
 | `history/story_history` | `ui.hide_structural` | `yes` | RM wrapper, no Clinergy control |
 | `history/story_history/any_event` | `ui.hide_structural` | `yes` | RM wrapper, no Clinergy control |
-| `history/story_history/any_event/symptom_sign` | `ui.core_concept` | `yes` | ThumbPainSymptom / ThumbSwellingSymptom present-absent control (summaryType AbsentPresent) |
-| `history/story_history/any_event/symptom_sign/anatomical_location` | `ui.hide_structural` | `yes` | Wrapper for laterality/sublocation rows |
-| `history/story_history/any_event/symptom_sign/anatomical_location/laterality` | `ui.detail_priority` | `0` | firstLayer: laterality (pain, swelling) |
-| `history/story_history/any_event/symptom_sign/anatomical_location/specific_site` | `ui.detail_priority` | `0` | firstLayer: sublocation (swelling) |
-| `history/story_history/any_event/symptom_sign/episode_duration` | `ui.detail_priority` | `0` | firstLayer: QuantityDuration (pain, swelling) |
-| `history/story_history/any_event/symptom_sign/character` | `ui.detail_priority` | `0` | firstLayer: AbsolutePainDescriptor (pain) |
-| `history/story_history/any_event/symptom_sign/severity_category` | `ui.detail_priority` | `0` | firstLayer: AbsoluteSeverity (pain, swelling) |
-| `history/story_history/any_event/symptom_sign/symptom_sign_frequency` | `ui.hide_structural` | `yes` | Wrapper for one frequency row |
-| `history/story_history/any_event/symptom_sign/symptom_sign_frequency/frequency_category` | `ui.detail_priority` | `0` | firstLayer: AbsoluteFrequency (pain) |
-| `history/story_history/any_event/symptom_sign/onset_timing` | `ui.detail_priority` | `0` | pain: moreLayer AbsoluteOnset; swelling: firstLayer AbsoluteOnset. Shared node, lowest LOD wins (OPEN QUESTION 1) |
-| `history/story_history/any_event/symptom_sign/progression` | `ui.detail_priority` | `1` | moreLayer: AbsoluteProgress (pain, swelling) |
-| `history/story_history/any_event/symptom_sign/progression` | `ui.disclosure` | `more` | moreLayer: AbsoluteProgress (pain, swelling) |
-| `history/story_history/any_event/symptom_sign/pattern` | `ui.detail_priority` | `1` | moreLayer: AbsoluteProcessPattern (pain) |
-| `history/story_history/any_event/symptom_sign/pattern` | `ui.disclosure` | `more` | moreLayer: AbsoluteProcessPattern (pain) |
-| `history/story_history/any_event/symptom_sign/palpation_characteristics` | `ui.hide_structural` | `yes` | Wrapper for consistency/texture rows |
-| `history/story_history/any_event/symptom_sign/palpation_characteristics/consistency` | `ui.detail_priority` | `1` | moreLayer: AbsoluteConsistency (swelling) |
-| `history/story_history/any_event/symptom_sign/palpation_characteristics/consistency` | `ui.disclosure` | `more` | moreLayer: AbsoluteConsistency (swelling) |
-| `history/story_history/any_event/symptom_sign/palpation_characteristics/surface_texture` | `ui.detail_priority` | `1` | moreLayer: AbsoluteTexture (swelling) |
-| `history/story_history/any_event/symptom_sign/palpation_characteristics/surface_texture` | `ui.disclosure` | `more` | moreLayer: AbsoluteTexture (swelling) |
+| `history/story_history/any_event/thumb_pain` | `ui.core_concept` | `yes` | ThumbPainSymptom present-absent control (summaryType AbsentPresent) |
+| `history/story_history/any_event/thumb_pain/anatomical_location` | `ui.hide_structural` | `yes` | Wrapper for the laterality row |
+| `history/story_history/any_event/thumb_pain/anatomical_location/laterality` | `ui.detail_priority` | `0` | ThumbPainSymptom firstLayer: laterality |
+| `history/story_history/any_event/thumb_pain/episode_duration` | `ui.detail_priority` | `0` | ThumbPainSymptom firstLayer: QuantityDuration |
+| `history/story_history/any_event/thumb_pain/character` | `ui.detail_priority` | `0` | ThumbPainSymptom firstLayer: AbsolutePainDescriptor |
+| `history/story_history/any_event/thumb_pain/severity_category` | `ui.detail_priority` | `0` | ThumbPainSymptom firstLayer: AbsoluteSeverity |
+| `history/story_history/any_event/thumb_pain/symptom_sign_frequency` | `ui.hide_structural` | `yes` | Wrapper for one frequency row |
+| `history/story_history/any_event/thumb_pain/symptom_sign_frequency/frequency_category` | `ui.detail_priority` | `0` | ThumbPainSymptom firstLayer: AbsoluteFrequency |
+| `history/story_history/any_event/thumb_pain/onset_timing` | `ui.detail_priority` | `1` | ThumbPainSymptom moreLayer: AbsoluteOnset |
+| `history/story_history/any_event/thumb_pain/onset_timing` | `ui.disclosure` | `more` | ThumbPainSymptom moreLayer: AbsoluteOnset |
+| `history/story_history/any_event/thumb_pain/progression` | `ui.detail_priority` | `1` | ThumbPainSymptom moreLayer: AbsoluteProgress |
+| `history/story_history/any_event/thumb_pain/progression` | `ui.disclosure` | `more` | ThumbPainSymptom moreLayer: AbsoluteProgress |
+| `history/story_history/any_event/thumb_pain/pattern` | `ui.detail_priority` | `1` | ThumbPainSymptom moreLayer: AbsoluteProcessPattern |
+| `history/story_history/any_event/thumb_pain/pattern` | `ui.disclosure` | `more` | ThumbPainSymptom moreLayer: AbsoluteProcessPattern |
+| `history/story_history/any_event/thumb_swelling` | `ui.core_concept` | `yes` | ThumbSwellingSymptom present-absent control (summaryType AbsentPresent) |
+| `history/story_history/any_event/thumb_swelling/anatomical_location` | `ui.hide_structural` | `yes` | Wrapper for laterality/sublocation rows |
+| `history/story_history/any_event/thumb_swelling/anatomical_location/laterality` | `ui.detail_priority` | `0` | ThumbSwellingSymptom firstLayer: laterality |
+| `history/story_history/any_event/thumb_swelling/anatomical_location/specific_site` | `ui.detail_priority` | `0` | ThumbSwellingSymptom firstLayer: sublocation |
+| `history/story_history/any_event/thumb_swelling/episode_duration` | `ui.detail_priority` | `0` | ThumbSwellingSymptom firstLayer: QuantityDuration |
+| `history/story_history/any_event/thumb_swelling/severity_category` | `ui.detail_priority` | `0` | ThumbSwellingSymptom firstLayer: AbsoluteSeverity |
+| `history/story_history/any_event/thumb_swelling/onset_timing` | `ui.detail_priority` | `0` | ThumbSwellingSymptom firstLayer: AbsoluteOnset (More in thumb pain, hence the separate instance) |
+| `history/story_history/any_event/thumb_swelling/progression` | `ui.detail_priority` | `1` | ThumbSwellingSymptom moreLayer: AbsoluteProgress |
+| `history/story_history/any_event/thumb_swelling/progression` | `ui.disclosure` | `more` | ThumbSwellingSymptom moreLayer: AbsoluteProgress |
+| `history/story_history/any_event/thumb_swelling/palpation_characteristics` | `ui.hide_structural` | `yes` | Wrapper for consistency/texture rows |
+| `history/story_history/any_event/thumb_swelling/palpation_characteristics/consistency` | `ui.detail_priority` | `1` | ThumbSwellingSymptom moreLayer: AbsoluteConsistency |
+| `history/story_history/any_event/thumb_swelling/palpation_characteristics/consistency` | `ui.disclosure` | `more` | ThumbSwellingSymptom moreLayer: AbsoluteConsistency |
+| `history/story_history/any_event/thumb_swelling/palpation_characteristics/surface_texture` | `ui.detail_priority` | `1` | ThumbSwellingSymptom moreLayer: AbsoluteTexture |
+| `history/story_history/any_event/thumb_swelling/palpation_characteristics/surface_texture` | `ui.disclosure` | `more` | ThumbSwellingSymptom moreLayer: AbsoluteTexture |
 | `assessment/problem_diagnosis` | `ui.core_concept` | `yes` | Diagnosis present/possible/excluded control (summaryType PresentPossibleExcluded) |
 | `assessment/problem_diagnosis/anatomical_location` | `ui.hide_structural` | `yes` | Wrapper for laterality row |
 | `assessment/problem_diagnosis/anatomical_location/laterality` | `ui.detail_priority` | `2` | ThumbSprain/ThumbFracture/ThumbJointDislocation firstLayer: laterality |
@@ -109,13 +122,33 @@ but leaves value formats to implementation policy, so the values below are **a p
 | `examination/physical_examination_findings/any_event/physical_examination_findings/range_of_motion_of_a_joint/pain_on_movement` | `ui.detail_priority` | `4` | ThumbMovementSign firstLayer: criterialLink ConseqPainOnMovement |
 | `examination/physical_examination_findings/any_event/physical_examination_findings/range_of_motion_of_a_joint/pain_on_movement` | `ui.disclosure` | `more` | ThumbMovementSign firstLayer: criterialLink ConseqPainOnMovement |
 
+## Pain and swelling as separate instances
+
+ThumbPainSymptom and ThumbSwellingSymptom share the same archetype, `openEHR-EHR-CLUSTER.symptom_sign.v2`, but Clinergy
+gives them different layers: AbsoluteOnset is More for pain and first layer for swelling. With one constraint node, both
+forms would share one path and one annotation. The pack therefore has two sibling constraint nodes with a name constraint
+(plain ADL 1.4 / OPT 1.4, `name/value`):
+
+| Form | Web template id | Path ending |
+|---|---|---|
+| Thumb pain | `thumb_pain` | `.../items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb pain']/items[at0164]` (`ui.detail_priority` 1) |
+| Thumb swelling | `thumb_swelling` | `.../items[openEHR-EHR-CLUSTER.symptom_sign.v2 and name/value='Thumb swelling']/items[at0164]` (`ui.detail_priority` 0) |
+
+Both instances keep the full archetype content (the OPT is larger for it); only the nodes with a Clinergy counterpart
+are annotated, the rest is left unannotated.
+
+**Future option, not implemented: ADL2 overlays.** In ADL2, a template can carry several template overlays that specialise
+the same base archetype (for example `openEHR-EHR-CLUSTER.ovl-symptom_sign-001.v2` for pain and `...-002.v2` for swelling,
+both with parent `symptom_sign.v2`, as `simple-diagnose-and-vitals.t.json` does for its archetypes). Each overlay then has its
+own overlay-relative annotations and can exclude nodes that do not apply, with no name constraint needed. That needs
+Archetype Designer / `.t.json` tooling and an ADL2-aware flattener. This pack ships no `.t.json`: it is authored as OPT 1.4, so
+there is nothing to keep in sync.
+
 ## Limitations and open questions
 
-1. **Shared nodes.** Pain and swelling share one `symptom_sign` archetype node, so one path can carry only one value.
-   Onset is More in pain but first layer in swelling; the lowest level (0) wins.
-2. **Nested use of one archetype.** Swelling's criterial links (pain, tenderness, erythema) are further `symptom_sign` instances and cannot be annotated separately with plain archetype paths.
-3. **Flag token.** `true` would be the natural value, but ehrtslib 0.20.0's OPT XML parser turns an item text `true` into a boolean and silently drops it, so `yes` is used.
-4. **Values and numbering.** `more` versus PEN&PAD's Additional / More / Further, and the `2*depth+layer` numbering, are my choices.
-5. **Inheritance and defaults.** It is undefined what an unannotated optional node means, and whether children inherit a parent's `ui.disclosure`.
-6. **Template id.** `v2.opt` is the *uncoded* variant (`DV_TEXT` where the coded `thumb-pain.opt` has `DV_CODED_TEXT`); the workbench's registered template is the coded one.
-7. **Source headers.** Some `data/forms/*.yaml` headers in the workbench still read "Private study copy: do not redistribute or publish", while `data/README.md` records the owner's approval; the owner should confirm before this is merged.
+1. **Criterial links.** Swelling's criterial links (pain, tenderness, erythema) are more `symptom_sign` instances. They could be
+   split the same way (further name-constrained siblings) but are not modelled here.
+2. **Flag token.** `true` would be the natural value, but ehrtslib 0.20.0's OPT XML parser turns an item text `true` into a boolean and silently drops it, so `yes` is used (an ehrtslib issue is being filed separately).
+3. **Values and numbering.** `more` versus PEN&PAD's Additional / More / Further, and the `2*depth+layer` numbering, are my choices.
+4. **Inheritance and defaults.** It is undefined what an unannotated optional node means, and whether children inherit a parent's `ui.disclosure`.
+5. **Template id.** `v2.opt` is the *uncoded* variant (`DV_TEXT` where the coded `thumb-pain.opt` has `DV_CODED_TEXT`); the workbench's registered template is the coded one.
