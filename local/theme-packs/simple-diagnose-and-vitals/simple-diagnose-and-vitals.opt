@@ -6176,4 +6176,61 @@ barn, för att avgöra om blodtillförseln till kroppsdelen sensorn sitter på �
             </items>
         </term_definitions>
     </component_ontologies>
+    <annotations path="/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0002]">
+        <items id="ui.detail_priority">0</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']">
+        <items id="ui.organiser">yes</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.respiration.v2]/data[at0001]/events[at0002]">
+        <items id="ui.hide_structural">yes</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.respiration.v2]/data[at0001]/events[at0002]/data[at0003]/items[at0004]">
+        <items id="ui.detail_priority">0</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.pulse.v2]/data[at0002]/events[at0003]">
+        <items id="ui.hide_structural">yes</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.pulse.v2]/data[at0002]/events[at0003]/data[at0001]/items[at0004]">
+        <items id="ui.detail_priority">0</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.blood_pressure.v2]/data[at0001]/events[at0006]">
+        <items id="ui.hide_structural">yes</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.blood_pressure.v2]/data[at0001]/events[at0006]/data[at0003]/items[at0004]">
+        <items id="ui.detail_priority">0</items>
+        <items id="ui.inline_with_parent">simple</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.blood_pressure.v2]/data[at0001]/events[at0006]/data[at0003]/items[at0005]">
+        <items id="ui.detail_priority">0</items>
+        <items id="ui.inline_with_parent">simple</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.blood_pressure.v2]/data[at0001]/events[at0006]/state[at0007]/items[at0008]">
+        <items id="ui.detail_priority">1</items>
+        <items id="ui.disclosure">more</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.body_temperature.v2]/data[at0002]/events[at0003]">
+        <items id="ui.hide_structural">yes</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.body_temperature.v2]/data[at0002]/events[at0003]/data[at0001]/items[at0004]">
+        <items id="ui.detail_priority">0</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]">
+        <items id="ui.hide_structural">yes</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]/data[at0003]/items[at0006]">
+        <items id="ui.detail_priority">0</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]/state[at0014]/items[openEHR-EHR-CLUSTER.inspired_oxygen.v1]">
+        <items id="ui.detail_priority">1</items>
+        <items id="ui.disclosure">more</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]/state[at0014]/items[openEHR-EHR-CLUSTER.inspired_oxygen.v1]/items[at0051]">
+        <items id="ui.detail_priority">1</items>
+        <items id="ui.disclosure">more</items>
+    </annotations>
+    <annotations path="/content[openEHR-EHR-SECTION.adhoc.v1 and name/value='Vital signs']/items[openEHR-EHR-OBSERVATION.pulse_oximetry.v1]/data[at0001]/events[at0002]/state[at0014]/items[openEHR-EHR-CLUSTER.inspired_oxygen.v1]/items[at0057]">
+        <items id="ui.detail_priority">1</items>
+        <items id="ui.disclosure">more</items>
+    </annotations>
 </template>
