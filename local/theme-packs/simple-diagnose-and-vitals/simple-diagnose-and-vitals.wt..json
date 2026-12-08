@@ -1,6 +1,6 @@
 {
   "templateId" : "simple-diagnose-and-vitals",
-  "semVer" : "0.1.0",
+  "semVer" : "0.4.0",
   "version" : "2.3",
   "defaultLanguage" : "en",
   "languages" : [ "sv", "de", "en" ],
@@ -64,7 +64,7 @@
       "rmType" : "EVALUATION",
       "nodeId" : "openEHR-EHR-EVALUATION.problem_diagnosis.v1",
       "min" : 0,
-      "max" : 1,
+      "max" : -1,
       "localizedNames" : {
         "sv" : "Problem/Diagnos",
         "de" : "Problem/Diagnose",
@@ -102,6 +102,59 @@
           "ui.detail_priority" : "0"
         },
         "aqlPath" : "/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0002]/value",
+        "inputs" : [ {
+          "type" : "TEXT"
+        } ]
+      }, {
+        "id" : "clinical_description",
+        "name" : "Clinical description",
+        "localizedName" : "Clinical description",
+        "rmType" : "DV_TEXT",
+        "nodeId" : "at0009",
+        "min" : 0,
+        "max" : 1,
+        "localizedNames" : {
+          "sv" : "Klinisk beskrivning",
+          "de" : "Klinische Beschreibung",
+          "en" : "Clinical description"
+        },
+        "localizedDescriptions" : {
+          "sv" : "En beskrivning av problemet eller diagnosen.",
+          "de" : "Beschreibung des Problems oder der Diagnose.",
+          "en" : "Narrative description about the problem or diagnosis."
+        },
+        "annotations" : {
+          "comment" : "Use to provide background and context, including evolution, episodes or exacerbations, progress and any other relevant details, about the problem or diagnosis.",
+          "ui.detail_priority" : "1",
+          "ui.disclosure" : "more"
+        },
+        "aqlPath" : "/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0009]/value",
+        "inputs" : [ {
+          "type" : "TEXT"
+        } ]
+      }, {
+        "id" : "comment",
+        "name" : "Comment",
+        "localizedName" : "Comment",
+        "rmType" : "DV_TEXT",
+        "nodeId" : "at0069",
+        "min" : 0,
+        "max" : 1,
+        "localizedNames" : {
+          "sv" : "Kommentar",
+          "de" : "Kommentar",
+          "en" : "Comment"
+        },
+        "localizedDescriptions" : {
+          "sv" : "En extra beskrivning av problemet eller diagnosen som inte tagits upp i andra fält.",
+          "de" : "Ergänzende Beschreibung des Problems oder der Diagnose, die nicht anderweitig erfasst wurde.",
+          "en" : "Additional narrative about the problem or diagnosis not captured in other fields."
+        },
+        "annotations" : {
+          "ui.detail_priority" : "1",
+          "ui.disclosure" : "more"
+        },
+        "aqlPath" : "/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0069]/value",
         "inputs" : [ {
           "type" : "TEXT"
         } ]
@@ -150,7 +203,7 @@
       "rmType" : "SECTION",
       "nodeId" : "openEHR-EHR-SECTION.adhoc.v1",
       "min" : 0,
-      "max" : 1,
+      "max" : -1,
       "localizedNames" : {
         "sv" : "Vitalparametrar",
         "de" : "Ad hoc Überschrift",
@@ -934,6 +987,32 @@
                 "terminologyId" : "SNOMED-CT"
               }
             }
+          }, {
+            "id" : "comment",
+            "name" : "Comment",
+            "localizedName" : "Comment",
+            "rmType" : "DV_TEXT",
+            "nodeId" : "at0063",
+            "min" : 0,
+            "max" : 1,
+            "localizedNames" : {
+              "sv" : "Kommentar",
+              "de" : "Kommentar",
+              "en" : "Comment"
+            },
+            "localizedDescriptions" : {
+              "sv" : "Kommentarer avseende mätningen av kroppstemperaturen som inte beskrivs i övriga datafält.",
+              "de" : "Zusätzliche Informationen über die Körpertemperatur, die nicht in anderen Bereichen dargestellt wurden.",
+              "en" : "Additional comment about the body temperature measurement not captured in other fields."
+            },
+            "annotations" : {
+              "ui.detail_priority" : "1",
+              "ui.disclosure" : "more"
+            },
+            "aqlPath" : "/content[openEHR-EHR-SECTION.adhoc.v1,'Vital signs']/items[openEHR-EHR-OBSERVATION.body_temperature.v2]/data[at0002]/events[at0003]/data[at0001]/items[at0063]/value",
+            "inputs" : [ {
+              "type" : "TEXT"
+            } ]
           }, {
             "id" : "time",
             "name" : "Time",
